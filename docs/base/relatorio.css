@@ -22,6 +22,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .assinatura { display: flex; align-items: center; gap: .7rem; font-weight: 600; font-size: .9375rem; margin-bottom: auto; }
 .assinatura .marca { height: 1.3rem; width: auto; display: block; overflow: visible; }
 .assinatura a { margin-left: auto; padding: .6rem 0; text-underline-offset: .25em; }
+.assinatura .casa { display: flex; align-items: center; gap: .7rem; margin-left: 0; color: inherit; text-decoration: none; } .assinatura .casa:hover { text-decoration: underline; text-decoration-color: var(--destaque); text-underline-offset: .35em; }
 h1 { font-size: clamp(2.3rem, 1.4rem + 3.4vw, 4rem); line-height: 1.02; letter-spacing: -.028em; max-width: 11.5em; margin: 3rem 0 1.25rem; }
 .abertura p { max-width: 34rem; }
 .botoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
@@ -142,6 +143,6 @@ footer p { font-size: .9375rem; max-width: 52rem; }
   .ao-vivo .moldura { margin: 1.75rem -1.25rem 0; border-radius: 0; }
   .moldura .botao { min-height: 3rem; padding: 0 1.2rem; font-size: 1.0625rem; }
   .outros { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
-  .conta .barra { flex-direction: column; gap: 1.75rem; } .conta .barra > div { flex: none !important; } .conta .barra i { width: var(--parte); height: 2.5rem; }
+  .conta .barra { flex-direction: column; gap: 1.75rem; } .conta .barra > div { flex: none !important; } .conta .barra i { width: var(--parte, 100%); height: 2.5rem; }
   tr { display: block; border-top: 1px solid var(--fio); padding: .95rem 0; } td, th { display: block; width: auto; border: 0 !important; padding: 0; } th { margin-bottom: .2rem; }
 }
