@@ -17,4 +17,4 @@ O tema era saúde e abuso de substâncias. Os jurados destacaram o visual em pre
 
 ## Certificado
 
-![Certificado do desafio](imagens/certificado-challenge-23.png)
+![Certificado do desafio](imagens/certificado-challenge-23.jpg)
